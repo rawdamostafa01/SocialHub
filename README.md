@@ -40,5 +40,5 @@ src/
 - [x] Like post, add / edit / delete comments, edit / delete post
 - [x] Change profile photo
 - [x] Notifications (bell badge, list, mark as read)
-- [ ] Like comments / replies
-- [ ] Deploy
+- [x] Like comments / replies
+- [x] Deploy
